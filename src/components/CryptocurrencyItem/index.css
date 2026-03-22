@@ -1,0 +1,52 @@
+/* Write your CSS code here */
+
+* {
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times;
+  font-size: large;
+  color: white;
+}
+
+body {
+  margin: 0px;
+  padding: 0px;
+}
+
+.CryptocurrencyItem-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.coin-logo {
+  height: 80px;
+  width: 80px;
+  margin: 15px;
+  border-radius: 80px;
+}
+
+.coin-type-name {
+  font-family: 'Roboto';
+  font-size: 25px;
+  color: #ffffff;
+  font-weight: 500;
+  font-style: none;
+  margin: 15px;
+}
+
+.item-container-one {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  margin-left: 30px;
+}
+
+.item-container-two {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  margin-right: 30px;
+}
